@@ -23,7 +23,7 @@ import {
   setRewardCouponActive,
   setRewardCouponChances,
   updateRewardCoupon,
-} from '@/lib/api/reward-actions';
+} from '@/lib/reward-actions-client';
 import { getRewardHistory } from '@/lib/api/rewards';
 import { kindOfTab, type RewardTab } from '@/lib/reward-kinds';
 import type { CouponAllocationStatus, CouponInput, RewardCoupon, RewardHistoryEntry, RewardStatus, RewardTrigger, RewardTriggerKind } from '@/types/reward';
